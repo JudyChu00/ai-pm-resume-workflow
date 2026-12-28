@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 产品经理简历改写"
+  short_description: "结合岗位要求追问真实项目细节，核对指标和职责，写出可投递的简历经历"
+  default_prompt: "请用 $ai-pm-resume-workflow 根据目标岗位和我的经历改写简历，优先追问最影响成稿的项目细节。"
