@@ -4,7 +4,17 @@
 
 你不需要先知道专业名词。给出一段口述、一份旧简历或目标岗位截图，Skill 会先解释这类工作里容易被忽略的判断，再用具体问题帮你回忆，最后写成能在面试里讲清的项目经历。
 
-**[下载单文件 SKILL.md](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.2.0/SKILL.md)** · **[下载技能包 ZIP](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.2.0/ai-pm-resume-workflow.zip)** · **[下载离线指标手册](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.2.0/metrics.html)** · [22 个业务方向](BUSINESS.md) · [完整对话示例](EXAMPLES.md)
+**[下载单文件 SKILL.md](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.3.0/SKILL.md)** · **[下载技能包 ZIP](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.3.0/ai-pm-resume-workflow.zip)** · **[下载离线指标手册](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.3.0/metrics.html)** · [22 个业务方向](BUSINESS.md) · [完整对话示例](EXAMPLES.md)
+
+## 面试里讲不清的那一步，往往值得写进简历
+
+“我把搜索无结果的问题解决了。”如果搜索词要求可拆洗，改写后却出现一堆不能拆洗的商品，应该怎样衡量效果？
+
+在一个虚构例子中，40 条原来无结果的查询经过改写，30 条有了商品，只有 23 条在前五项中找到满足全部要求的商品。产品经理发现了被丢掉的条件，并据此改变验收规则。
+
+> 针对搜索改写丢失必要属性的问题，制定必保条件与前五项验收标准。回放 40 条原空结果查询，23 条找回符合全部必要条件的商品。
+
+打开[项目难点与成果证据](EVIDENCE.md)，可按知识库、任务型 Agent、客服工单、自动质检、企业报告、开发者服务、广告创作与搜索策略选择一条路径。每次从一件事开始，追到能写进项目的证据就停。
 
 ## 先选最像你的一种情况
 
@@ -12,10 +22,10 @@
 | --- | --- | --- |
 | 经历很多，讲不出为什么做 | [逐模块项目梳理](PROJECT.md) | 按目标岗位帮我找出最值得写的取舍和实际责任。 |
 | 有业务数据，怕算错 | [105 项产品指标](PRODUCT.md) | 帮我拆开试用、实扣、续费、退款与投放回收，复算能写的变化。 |
-| 做 AI，不清楚如何验收 | [163 项 AI 指标](AI.md) | 帮我从一次退回找出该看什么、怎么算、去哪里找证据。 |
-| 做中台或提效，没有营收 | [58 项中台与团队指标](TEAM.md) | 帮我区分覆盖、接入、独立使用和复用，判断能否写降本。 |
+| 做 AI，不清楚如何验收 | [177 项 AI 指标](AI.md) | 帮我从一次退回找出该看什么、怎么算、去哪里找证据。 |
+| 做中台或提效，没有营收 | [61 项中台与团队指标](TEAM.md) | 帮我区分覆盖、接入、独立使用和复用，判断能否写降本。 |
 
-**33 组，326 项**。每组给出一个开场问题、适用范围与可查证据。每项列出使用场景、分子或算法、分母和易错点。默认只挑和个人贡献最相关的几项。建议口径需结合实际系统确认。
+**39 组，343 项**。每组给出一个开场问题、适用范围与可查证据。每项列出使用场景、分子或算法、分母和易错点。默认只挑和个人贡献最相关的几项。建议口径需结合实际系统确认。
 
 例如“有 80% 的咨询没转人工”。先找工单是否有办结回执，再看用户会不会为了同一问题再次回来。如果只有转接记录，简历里就保留“未转人工”这个准确说法。[看客服、平台与订阅的改稿过程](EXAMPLES.md)
 
@@ -39,7 +49,7 @@
 
 ## 直接开始
 
-在能读取附件的 AI 对话里上传[单文件完整版](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.2.0/SKILL.md)，发送下面这段话。不会写的地方可以留空。
+在能读取附件的 AI 对话里上传[单文件完整版](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.3.0/SKILL.md)，发送下面这段话。不会写的地方可以留空。
 
 ```text
 请按这份 Skill 帮我挖掘一段简历经历。我想投 [岗位]。
@@ -50,7 +60,7 @@
 再告诉我这段最能证明什么，以及面试官可能追问什么。
 ```
 
-**三种文件怎么选**　想先了解有哪些指标，可以下载 metrics.html 用浏览器打开，按场景、关键词或编号搜索，复制口径，复算两期比例。　单文件包含主流程、业务手册、项目梳理和三份指标表。支持技能目录的工具建议用 ZIP，便于只读取相关章节。对话工具附件较小时，可从仓库只取 [SKILL.md](SKILL.md) 与所需分册。无需提供原始客户记录，发送前请删去姓名、联系方式、内部链接和保密数据。请勿在公开 Issue 中贴简历。
+**三种文件怎么选**　想先了解有哪些指标，可以下载 metrics.html 用浏览器打开，按场景、关键词或编号搜索，复制口径，复算两期比例。单文件包含主流程、业务手册、项目梳理、难点追问和三份指标表。支持技能目录的工具建议用 ZIP，便于只读取相关章节。对话工具附件较小时，可从仓库只取 [SKILL.md](SKILL.md) 与所需分册。无需提供原始客户记录，发送前请删去姓名、联系方式、内部链接和保密数据。请勿在公开 Issue 中贴简历。
 
 ## 能帮你想起哪些事
 
@@ -69,6 +79,7 @@
 
 | 你手上有 | 复制这句话 |
 | --- | --- |
+| 一次项目面试反馈 | 只抓一个最影响项目可信度的地方，先解释业务上有什么区别，再用一件具体的事帮我还原决定和结果。 |
 | 一份旧简历 | 对照这份 JD，先挑最有说服力的两个项目，说明各自能证明什么，再改正文。 |
 | 一张招聘截图 | 先区分硬性要求和加分项，指出没截全的地方，再问我最相关的经历。 |
 | 一段零散口述 | 每次只问一个问题，先帮我回忆当时放弃了哪个方案，为什么。 |
@@ -78,17 +89,17 @@
 
 ## 在 Codex 中复用
 
-先复制安装请求到 Codex 对话框。安装完成后，发送下一段请求并附上脱敏材料。如果还没识别出技能，重新打开会话再试。
+把当前仓库首页地址与以下安装请求一起发给 Codex。安装完成后，发送下一段请求并附上脱敏材料。如果还没识别出技能，重新打开会话再试。
 
 ```text
-请用 $skill-installer 从 GitHub 仓库 JudyChu00/ai-pm-resume-workflow 安装根目录的技能，使用 --path . --name ai-pm-resume-workflow，保留同目录全部 Markdown 分册。
+请用 $skill-installer 从我提供的仓库地址安装根目录的技能，使用 --path . --name ai-pm-resume-workflow，保留同目录全部 Markdown 分册。
 ```
 
 ```text
 请用 $ai-pm-resume-workflow 根据这份 JD 和我的简历改写项目经历，先从最相关的一段开始。
 ```
 
-也可以解压[技能包](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.2.0/ai-pm-resume-workflow.zip)，将里面的 `ai-pm-resume-workflow` 文件夹放进 Codex 个人技能目录，例如 `~/.codex/skills/`。目录中应直接包含 `SKILL.md`、五份分册和 `agents/`。若同名技能已存在，先备份自己的修改。
+也可以解压[技能包](https://github.com/JudyChu00/ai-pm-resume-workflow/releases/download/v1.3.0/ai-pm-resume-workflow.zip)，将里面的 `ai-pm-resume-workflow` 文件夹放进 Codex 个人技能目录，例如 `~/.codex/skills/`。目录中应直接包含 `SKILL.md`、六份分册和 `agents/`。若同名技能已存在，先备份自己的修改。
 
 ## 四步怎么走
 

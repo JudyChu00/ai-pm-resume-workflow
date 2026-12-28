@@ -18,7 +18,7 @@
 
 **可查证据**　安装归因、投放账单、活跃及页面事件、首付订单
 
-投放术语可核对 [Google Ads 的 CPA](https://support.google.com/google-ads/answer/6396841?hl=en-en) 与 [投资回报](https://support.google.com/google-ads/answer/1722066?hl=en-27)。若团队称收入除以广告费为 ROI，在对外材料里写明“收入 ÷ 广告费”，避免与净回报混淆。
+投放术语可核对 [平均行动成本](https://support.google.com/google-ads/answer/6396841?hl=en-en) 与 [投资回报](https://support.google.com/google-ads/answer/1722066?hl=en-27)。若团队称收入除以广告费为 ROI，在对外材料里写明“收入 ÷ 广告费”，避免与净回报混淆。
 
 | 编号与指标 | 何时使用 | 分子或直接算法 | 分母 | 复核要点 |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@
 
 **可查证据**　支付流水、订阅链、商店结算、退款及争议明细
 
-不同销售、分成和订阅字段的例子见 [Apple 销售与趋势字段](https://developer.apple.com/help/app-store-connect/reference/reporting/sales-and-trends-metrics-and-dimensions/)。具体结算以对应期间的原始报表为准。
+不同销售、分成和订阅字段的例子见 [应用商店销售与趋势字段](https://developer.apple.com/help/app-store-connect/reference/reporting/sales-and-trends-metrics-and-dimensions/)。具体结算以对应期间的原始报表为准。
 
 | 编号与指标 | 何时使用 | 分子或直接算法 | 分母 | 复核要点 |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@
 
 **可查证据**　订阅链和变更事件、到期表、权益快照、积分流水
 
-取消、宽限与权益到期可能处于不同时间点，可对照 [Google Play 订阅生命周期](https://developer.android.com/google/play/billing/lifecycle/subscriptions)。
+取消、宽限与权益到期可能处于不同时间点，可对照 [应用商店订阅生命周期](https://developer.android.com/google/play/billing/lifecycle/subscriptions)。
 
 | 编号与指标 | 何时使用 | 分子或直接算法 | 分母 | 复核要点 |
 | --- | --- | --- | --- | --- |
@@ -173,7 +173,7 @@
 
 **可查证据**　网站事件、搜索来源、会话与交易关联表
 
-采用 GA4 时核对[互动与跳出](https://support.google.com/analytics/answer/12195621?hl=en)和[报表字段](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema)。表中的自定义业务转化以事件去重规则为准。
+采用此口径时核对[互动与跳出](https://support.google.com/analytics/answer/12195621?hl=en)和[报表字段](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema)。表中的自定义业务转化以事件去重规则为准。
 
 | 编号与指标 | 何时使用 | 分子或直接算法 | 分母 | 复核要点 |
 | --- | --- | --- | --- | --- |
@@ -192,7 +192,7 @@
 | P06.13 **自然搜索会话**（计数） | 看搜索引擎带来访问 | 会话渠道判为自然搜索的次数 | — | 自然社交不并入 SEO |
 | P06.14 **自然搜索总用户**（计数） | 看自然覆盖 | 至少有一次自然搜索会话的去重访客 | — | 跨渠道用户有重叠，非全站 UV |
 | P06.15 **平均会话时长**（相除） | 看停留 | 同口径会话持续时长合计（秒） | 该组会话数 | 末次事件未上报会低估，不等同前台互动时长 |
-| P06.16 **跳出率（GA4）**（比率） | 看落地页互动 | 非互动会话数 | 该组会话总数 | 互动按配置时长、关键事件或至少两次页面或屏幕浏览判定 |
+| P06.16 **跳出率（按非互动会话）**（比率） | 看落地页互动 | 非互动会话数 | 该组会话总数 | 互动按配置时长、关键事件或至少两次页面或屏幕浏览判定 |
 | P06.17 **购买次数**（计数） | 衡量交易频次 | 可归因成功购买的去重交易号数 | — | 一个人可买多次，排除事件重发 |
 | P06.18 **购买收入**（金额） | 看自然流量变现 | 归因给该组会话的有效交易实付总额 | — | 标明是否回扣退款，不能与平台结算混加 |
 | P06.19 **电子商务会话转化率**（比率） | 看访问到购买 | 至少一次成功购买的会话数 | 同渠道会话数 | 用购买次数作分子是每会话订单数 |
